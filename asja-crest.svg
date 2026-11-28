@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 112">
+<path d="M50 4 91 18v34c0 26-16 44-41 56C25 96 9 78 9 52V18Z" fill="#102b50" stroke="#c99c4b" stroke-width="4"/>
+<path d="M50 11 84 23v29c0 21-12 36-34 47C28 88 16 73 16 52V23Z" fill="none" stroke="#e8c477" stroke-width="1.5"/>
+<path d="M27 37h46v5H27zm5 8h36v4H32z" fill="#e6bd69"/>
+<path d="M25 56q25-12 50 0v22q-25-12-50 0z" fill="#fff"/>
+<path d="M50 55v25" stroke="#c99c4b" stroke-width="2"/>
+<path d="M29 58q10-5 19-2v17q-10-4-19 1zm42 0q-10-5-19-2v17q10-4 19 1z" fill="#e8edf2"/>
+<path d="M37 27h26" stroke="#e6bd69" stroke-width="2"/>
+<text x="50" y="94" text-anchor="middle" font-family="Arial" font-size="8" font-weight="bold" fill="#e6bd69">ASJA</text>
+</svg>
