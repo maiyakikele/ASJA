@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>School Portal | Abubakar Siddiq Jega Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="portal.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+  <a class="brand" href="index.html"><img src="logo.png" alt="ASJA logo" class="crest"><span class="brand-copy"><strong>ABUBAKAR SIDDIQ</strong><b>JEGA ACADEMY</b><small>SCHOOL PORTAL</small></span></a>
+  <a class="portal-link" href="index.html" style="background:#102b50;color:#fff;padding:12px 17px;font-size:12px;font-weight:600">← Back to website</a>
+</div></header>
+<main class="pp"><div class="container"><div class="pcard">
+  <div id="login">
+    <div class="tabs" role="tablist"><button data-tab="student">Student</button><button data-tab="parent">Parent</button><button data-tab="staff">Teacher / Admin</button></div>
+
+    <section class="panel" id="p-student"><h2>Student portal</h2><p>Sign in with your admission number and PIN to check your results.</p>
+      <form class="pf" data-who="student"><label>Admission number<input name="adm" required autocomplete="username" placeholder="e.g. ASJA/2026/001"></label><label>PIN<input name="pin" type="password" required inputmode="numeric" autocomplete="current-password"></label><button class="btn btn-navy" type="submit">Sign in</button><p class="msg" role="alert"></p></form></section>
+
+    <section class="panel" id="p-parent" hidden><h2>Parent portal</h2><p>Use your child’s admission number and the parent PIN given by the school to follow their performance.</p>
+      <form class="pf" data-who="parent"><label>Child’s admission number<input name="adm" required placeholder="e.g. ASJA/2026/001"></label><label>Parent PIN<input name="pin" type="password" required inputmode="numeric"></label><button class="btn btn-navy" type="submit">Sign in</button><p class="msg" role="alert"></p></form></section>
+
+    <section class="panel" id="p-staff" hidden><h2>Staff portal</h2><p>Teachers and administrators sign in with their school email and password.</p>
+      <form class="pf" id="sf"><label>Email<input name="email" type="email" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="btn btn-navy" type="submit">Sign in</button><p class="msg" role="alert"></p></form>
+      <div id="staffApp" hidden>
+        <div class="bar" style="margin:-34px -34px 20px"><b id="who"></b><button class="link" id="out">Sign out</button></div>
+        <h3>Continuous assessment and examination scores</h3>
+        <div class="row"><label>Class<input id="tcls" placeholder="e.g. JSS 1"></label><label>Session<input id="tses" placeholder="2026/2027"></label><label>Term<select id="tterm"><option>First Term</option><option>Second Term</option><option>Third Term</option></select></label><label>Subject<input id="tsub" placeholder="e.g. Mathematics"></label></div>
+        <div class="row"><button class="btn btn-navy" id="dca" type="button">Download CA template</button><button class="btn btn-navy" id="dex" type="button">Download exam template</button><label class="btn btn-gold filebtn" style="display:inline-flex;flex:0 0 auto">Upload filled template<input type="file" id="up" accept=".csv" hidden></label><button class="btn btn-dark" id="view" type="button">View scores</button></div>
+        <p class="note">Maximum scores: CA 1 = 20, CA 2 = 20, Exam = 60. Open the template in Excel, type the scores, save as CSV and upload it.</p>
+        <p class="msg" id="stmsg" role="status"></p><div id="scores" class="tw"></div>
+        <div class="admin-only" hidden><h3>Administration</h3>
+          <div class="row"><button class="btn btn-dark" id="dst" type="button">Download student list template</button><label class="btn btn-gold filebtn" style="display:inline-flex;flex:0 0 auto">Import students<input type="file" id="ims" accept=".csv" hidden></label></div>
+          <p class="note">Importing creates each student’s admission record and a student PIN and parent PIN. A “PIN slips” file downloads once: keep it private and give each family its PINs.</p></div>
+      </div>
+    </section>
+  </div>
+  <div id="report" hidden></div>
+</div></div></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="portal-config.js"></script>
+<script src="portal.js"></script>
+</body>
+</html>
