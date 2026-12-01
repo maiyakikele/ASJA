@@ -1,2 +1,1 @@
-// Paste the two values from Supabase > Project Settings > API
-window.ASJA_CONFIG = { url: "", key: "" };
+window.ASJA_CONFIG = { url: "https://pwdcvjkyeegryjthdzml.supabase.co", key: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InB3ZGN2amt5ZWVncnlqdGhkem1sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYwNzU3ODIsImV4cCI6MjExMTY1MTc4Mn0.i5ARnvIO5Nw4JqdBE2HJD66p752_GFKQ4qczLw4Ut3w" };
