@@ -15,3 +15,5 @@
 .contact-details a:hover{color:#a77e3c}
 @media(max-width:540px){.team-grid{grid-template-columns:1fr 1fr;gap:12px}.avatar{width:72px;height:72px}.member{padding:18px 10px}}
 .junior{background-image:url("junior-section.jpg")}.senior{background-image:url("secondary-section.jpg")}.program-image{background-position:center 40%}
+.crest{width:auto;height:62px;max-width:100px;object-fit:contain}.footer-brand .crest{background:#fff;border-radius:8px;padding:5px;height:58px}
+@media(max-width:820px){.crest{width:auto;height:52px}.footer-brand .crest{height:50px}}
